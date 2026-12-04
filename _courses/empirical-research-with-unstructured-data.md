@@ -51,6 +51,9 @@ schedule:
   - week: 3
     topic: Econometric Problems, Interpretability, and (Imperfect) Solutions
     when: Nov 20, 9–11 am, B120
+    materials:
+      - label: Slides
+        url: https://jiezhouecon.github.io/ai-in-economics-notes/slides/lec3.pdf
   - week: 4
     topic: "Beyond Text: Other Modalities"
     when: Dec 4, 9–11 am, B120
