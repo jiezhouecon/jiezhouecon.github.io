@@ -57,6 +57,9 @@ schedule:
   - week: 4
     topic: "Beyond Text: Other Modalities"
     when: Dec 4, 9–11 am, B120
+    materials:
+      - label: Slides
+        url: https://jiezhouecon.github.io/ai-in-economics-notes/slides/lec4.pdf
 ---
 
 The world is unstructured. Empirical research has relied on data that arrives already structured into tables, but the majority of information about economic behavior is embedded in unstructured sources such as texts, audios, or images.
